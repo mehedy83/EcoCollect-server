@@ -7,8 +7,8 @@ collects and records actual weights; the customer pays the backend-calculated
 fee online via SSLCommerz; the operator then records recycling
 (recyclable vs non-recyclable) and completes the request.
 
-- **Live API:** _placeholder — add the deployed server URL here_
-- **Live client:** _placeholder — add the deployed client URL here_
+- **Live API:** https://ecocollect-server-jjh0.onrender.com
+- **Live client:** https://ecocollect.mmhs.vercel.app
 - **Server repository:** https://github.com/mehedy83/EcoCollect-server
 - **Client repository:** https://github.com/mehedy83/EcoCollect-client
 
@@ -102,7 +102,7 @@ and upload signatures return `503` with a clear message instead of crashing.
 
 | Role | Email | Password |
 | --- | --- | --- |
-| Admin | set via `ADMIN_EMAIL` | set via `ADMIN_PASSWORD` |
+| Admin | `admin@ecocollect.com` | see submission form |
 | Operator | `operator@ecocollect.demo` | `Operator123` |
 | Customer | `customer@ecocollect.demo` | `Customer123` |
 
