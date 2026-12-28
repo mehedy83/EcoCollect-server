@@ -16,48 +16,50 @@ const { calculateEstimatedFee, calculateFinalFee, round2 } =
   await import("../src/lib/workflow.js");
 
 const img = (id) => `https://images.unsplash.com/${id}?w=900&q=80&auto=format&fit=crop`;
-// All image ids below were verified to return HTTP 200 from Unsplash.
+// Category images are item-matched photos hosted on Cloudinary
+// (plastic bottles, cardboard boxes, glass bottles, aluminium can
+// bales, circuit boards, compost) and verified visually.
 
 const CATEGORIES = [
   {
     name: "Plastic",
     description: "PET bottles, containers, bags and other household plastic waste, sorted and recycled into new products.",
-    image: img("photo-1604187351574-c75ca79f5807"),
+    image: "https://res.cloudinary.com/fksqvog6/image/upload/w_900,q_auto,f_auto/v1798465603/ecocollect/nak3awpm7arbcnhri8bs.jpg",
     pricePerKg: 30,
     acceptedExamples: ["PET bottles", "Plastic containers", "Polythene bags", "Plastic chairs"],
   },
   {
     name: "Paper & Cardboard",
     description: "Newspapers, office paper, cartons and cardboard packaging collected for paper recycling mills.",
-    image: img("photo-1605600659908-0ef719419d41"),
+    image: "https://res.cloudinary.com/fksqvog6/image/upload/w_900,q_auto,f_auto/v1798465635/ecocollect/zozlsuxg1jbxyc0rjv2l.webp",
     pricePerKg: 20,
     acceptedExamples: ["Newspapers", "Cardboard boxes", "Office paper", "Books & magazines"],
   },
   {
     name: "Glass",
     description: "Glass bottles and jars, carefully collected and sent for crushing and remelting.",
-    image: img("photo-1526951521990-620dc14c214b"),
+    image: "https://res.cloudinary.com/fksqvog6/image/upload/w_900,q_auto,f_auto/v1798465637/ecocollect/cwsbbmoqomjx3ch8nqgr.webp",
     pricePerKg: 15,
     acceptedExamples: ["Glass bottles", "Jam jars", "Broken glass (wrapped)"],
   },
   {
     name: "Metal",
     description: "Tin, aluminium, iron and other scrap metal with high recycling value.",
-    image: img("photo-1532996122724-e3c354a0b15b"),
+    image: "https://res.cloudinary.com/fksqvog6/image/upload/w_900,q_auto,f_auto/v1798465639/ecocollect/jxnrmntsldcquumfajop.jpg",
     pricePerKg: 60,
     acceptedExamples: ["Tin cans", "Aluminium cans", "Iron rods", "Old utensils"],
   },
   {
     name: "E-Waste",
     description: "Old electronics and batteries handled safely so hazardous parts never reach landfills.",
-    image: img("photo-1550009158-9ebf69173e03"),
+    image: "https://res.cloudinary.com/fksqvog6/image/upload/w_900,q_auto,f_auto/v1798465640/ecocollect/zdvc9lm1t5r7jbx4694i.jpg",
     pricePerKg: 80,
     acceptedExamples: ["Old phones", "Laptops & chargers", "Batteries", "Cables & adapters"],
   },
   {
     name: "Organic",
     description: "Kitchen and garden waste turned into compost instead of rotting in landfills.",
-    image: img("photo-1542601906990-b4d3fb778b09"),
+    image: "https://res.cloudinary.com/fksqvog6/image/upload/w_900,q_auto,f_auto/v1798465641/ecocollect/o1yjdgiekmyvwk0dwgtf.webp",
     pricePerKg: 10,
     acceptedExamples: ["Vegetable peels", "Food scraps", "Garden leaves", "Tea leaves"],
   },
