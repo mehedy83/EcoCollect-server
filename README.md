@@ -90,7 +90,7 @@ Names only — set real values in `.env` locally and in your host's dashboard
 | `SSLCOMMERZ_STORE_ID` / `SSLCOMMERZ_STORE_PASSWORD` | SSLCommerz store credentials |
 | `SSLCOMMERZ_IS_LIVE` | `true` for live gateway, anything else = sandbox |
 | `GEMINI_API_KEY` | Google Gemini API key |
-| `GEMINI_MODEL` | Optional, defaults to `gemini-2.0-flash` |
+| `GEMINI_MODEL` | Optional, defaults to `gemini-3.6-flash` |
 | `CLOUDINARY_CLOUD_NAME` / `CLOUDINARY_API_KEY` / `CLOUDINARY_API_SECRET` | Cloudinary signed uploads |
 | `CLOUDINARY_FOLDER` | Optional upload folder, defaults to `ecocollect` |
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` / `ADMIN_NAME` | Used by `npm run create-admin` |

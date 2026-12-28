@@ -109,7 +109,7 @@ export const aiChat = async (req, res) => {
         "Sorry, the AI assistant is not available right now. You can still explore our waste categories and request a pickup from your dashboard.",
     });
   }
-  const model = process.env.GEMINI_MODEL || "gemini-2.0-flash";
+  const model = process.env.GEMINI_MODEL || "gemini-3.6-flash";
   const contents = [];
   if (Array.isArray(history)) {
     for (const turn of history.slice(-10)) {
